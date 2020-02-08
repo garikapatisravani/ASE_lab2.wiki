@@ -17,9 +17,8 @@ https://openweathermap.org/api/hourly-forecast
 Results:
 We need to provide the state code or city name and when we click on the submit, we need to pass the details(entered) to service to make the API calls.
 
- ![](Screenshots/Screenshot (26).png)
+![](https://github.com/garikapatisravani/ASE_lab2/blob/master/Screenshots/Screenshot%20(26).png)
 
 For example, we enter the city name as Kansas City, we got the following output.
 
- [Screenshots/Screenshot (27).png](Screenshots/Screenshot (27).png)
-
+![](https://github.com/garikapatisravani/ASE_lab2/blob/master/Screenshots/Screenshot%20(27).png)
