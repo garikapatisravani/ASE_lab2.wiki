@@ -21,5 +21,5 @@ We need to provide the state code or city name and when we click on the submit, 
 
 For example, we enter the city name as Kansas City, we got the following output.
 
- 
+ [Screenshots/Screenshot (27).png](Screenshots/Screenshot (27).png)
 
