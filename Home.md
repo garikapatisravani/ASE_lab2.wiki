@@ -14,34 +14,12 @@ https://openweathermap.org/api/hourly-forecast
 6.We have developed UI using HTML and styling is done using CSS
 
 
-
-
-
-
-
-
-
-
-
-
-
 Results:
 We need to provide the state code or city name and when we click on the submit, we need to pass the details(entered) to service to make the API calls.
 
- 
-
-
-
-
-
-
-
-
-
+ ![](Screenshots/Screenshot (26).png)
 
 For example, we enter the city name as Kansas City, we got the following output.
 
  
-
-
 
